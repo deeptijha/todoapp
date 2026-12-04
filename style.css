@@ -1,0 +1,114 @@
+.error{
+  color:red;
+  font-weight: bold;
+}
+
+.done {
+    text-decoration: line-through;
+    color: #888;
+}
+
+body{
+  background-color: rgb(135, 133, 133);
+  display:flex;
+  flex-direction: column; /* Stacks items vertically (use 'row' for side-by-side) */
+  justify-content: center; /* Centers vertically (when direction is column) */
+  align-items: center;     /* Centers horizontally (when direction is column) */
+  text-align: center;      /* Centers wrapped text inside elements */
+  gap: 30px;              /* Space between search bar and result card */
+  min-height: 100vh;
+}
+
+.container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 24px;
+  gap: 15px;
+  text-align: center;
+  width: 100%;
+  max-width: 500px;
+}
+
+
+.input-group {
+  display: flex;
+  gap: 8px;
+  width: 100%; /* Lets the group fill the container width */
+}
+
+.input-group input {
+  flex: 1; /* Makes the textbox stretch to fill available space */
+  padding: 10px;
+  border: 1px solid #575555;
+  border-radius:6px;
+  font-size:16px;
+}
+
+.input-group input:focus{
+   border-color:#007bff;
+   box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+   outline:none;
+}
+.input-group button {
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: #fff;
+  border:none;
+  border-radius:6px;
+  font-weight:600;
+  transition: background-color 0.2s;
+}
+
+.input-group button:hover {
+  background-color: #0056b3; 
+}
+
+@media (max-width: 480px) {
+  .input-group {
+    flex-direction: column; /* Stacks textbox and button vertically on phones */
+  }
+}
+
+ul{
+   list-style: none;
+   padding: 0;
+   margin: 0;
+   width: 100%;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 5px;
+  border-bottom: 1px solid #ddd;
+}
+
+li span {
+  text-align: left;
+  cursor: pointer;
+}
+
+#lists{
+  width:100%;
+}
+
+li button {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+li button:hover {
+  background-color: #c0392b;
+}
